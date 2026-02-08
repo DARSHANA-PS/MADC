@@ -1,0 +1,381 @@
+/* src/components/Faculty.css */
+.faculty,
+.members-section {
+  background: radial-gradient(circle at 50% 0%, #1a1a2e 0%, #0f0f1a 100%);
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0;
+  min-height: 100vh;
+}
+
+.members-section {
+  background: radial-gradient(circle at 50% 100%, #1a1a2e 0%, #0f0f1a 100%);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.section-bg-text {
+  position: absolute;
+  top: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 15vw;
+  font-family: 'Orbitron', sans-serif;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.02);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #a0aec0;
+  font-size: 1.2rem;
+  margin-bottom: 3rem;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.advisor-phone {
+  margin-top: 10px;
+  color: #a0aec0;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==================== FACULTY ADVISORS ==================== */
+.faculty-advisors-section {
+  position: relative;
+  z-index: 2;
+  margin-bottom: 5rem;
+}
+
+.advisors-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  padding: 0 20px;
+}
+
+.advisor-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  padding: 25px;
+  text-align: center;
+  width: 300px;
+  transition: all 0.4s ease;
+}
+
+.advisor-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.advisor-image-wrapper {
+  width: 180px;
+  height: 180px;
+  margin: 0 auto 20px;
+  position: relative;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid rgba(255, 255, 255, 0.1);
+}
+
+.advisor-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.advisor-card:hover .advisor-image-wrapper img {
+  transform: scale(1.1);
+}
+
+.advisor-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.advisor-card:hover .advisor-overlay {
+  opacity: 1;
+}
+
+.advisor-info h3 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.advisor-info .role {
+  color: #667eea;
+  font-weight: 500;
+  margin-bottom: 5px;
+  font-size: 1.1rem;
+}
+
+.advisor-info .department {
+  color: #718096;
+  font-size: 0.9rem;
+}
+
+/* ==================== TEAM HIERARCHY ==================== */
+.team-hierarchy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 60px;
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+.tier-row {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.sub-section-title {
+  color: #fff;
+  font-size: 2rem;
+  margin: 40px 0 20px;
+  text-align: center;
+}
+
+/* ==================== OFFICE BEARERS ==================== */
+.office-bearers-section {
+  position: relative;
+  z-index: 2;
+  padding: 0 20px;
+}
+
+.bearers-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ==================== CARDS ==================== */
+.bearer-card-modern {
+  background: rgba(22, 22, 35, 0.8);
+  border-radius: 20px;
+  overflow: hidden;
+  width: 280px;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.bearer-card-modern.large-card {
+  width: 320px;
+  transform: scale(1.1);
+  z-index: 5;
+  border-color: rgba(255, 215, 0, 0.3);
+  /* Gold border for Secretary */
+  box-shadow: 0 15px 50px rgba(255, 215, 0, 0.1);
+}
+
+.bearer-card-modern:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.bearer-card-modern.large-card:hover {
+  transform: scale(1.1) translateY(-10px);
+}
+
+.bearer-header {
+  height: 80px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-bottom: 20px;
+  /* Space for image overlap */
+}
+
+.bearer-role-icon {
+  font-size: 1.5rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-right: 8px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.bearer-role-text {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.bearer-content {
+  padding: 0 20px 25px;
+  text-align: center;
+  margin-top: -40px;
+  /* Pull content up */
+}
+
+.bearer-img-container {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  padding: 4px;
+  background: #1a1a2e;
+  /* Match section bg */
+  position: relative;
+  z-index: 2;
+}
+
+.large-card .bearer-img-container {
+  width: 120px;
+  height: 120px;
+}
+
+.bearer-img-container img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.1);
+}
+
+.bearer-name {
+  color: #fff;
+  font-size: 1.25rem;
+  margin-bottom: 5px;
+  font-weight: 600;
+}
+
+.bearer-year {
+  color: #a0aec0;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.bearer-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.bearer-actions a {
+  color: #718096;
+  font-size: 1.1rem;
+  transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.bearer-actions a:hover {
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.bearer-badges {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.badge-pill {
+  background: rgba(255, 255, 255, 0.1);
+  color: #e2e8f0;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+/* ==================== CLUB MEMBERS GRID ==================== */
+.members-grid-simple {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 30px;
+  width: 100%;
+  max-width: 1000px;
+}
+
+.simple-member-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.simple-member-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-5px);
+}
+
+.simple-member-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.simple-member-card h4 {
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+.simple-member-card p {
+  color: #a0aec0;
+  font-size: 0.8rem;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media (max-width: 768px) {
+  .section-bg-text {
+    font-size: 20vw;
+  }
+
+  .advisors-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .advisor-card,
+  .bearer-card-modern,
+  .bearer-card-modern.large-card {
+    width: 100%;
+    max-width: 300px;
+    transform: none !important;
+  }
+
+  .tier-row {
+    gap: 30px;
+  }
+}
